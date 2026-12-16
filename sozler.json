@@ -128,16 +128,16 @@
    "meal": "Suat Yıldırım"
   },
   {
-   "id": "K18",
-   "ar": "یَا بَنِیَّ اذْهَبُوا فَتَحَسَّسُوا مِنْ یُوسُفَ وَاَخٖیهِ وَلَا تَایْــَٔسُوا مِنْ رَوْحِ اللّٰهِؕ اِنَّهُ لَا یَایْــَٔسُ مِنْ رَوْحِ اللّٰهِ اِلَّا الْقَوْمُ الْكَافِرُونَ",
-   "tr": "“Evlatlarım, haydi gidiniz, bütün duyularınızı, hislerinizi kullanarak vargücünüzle Yusuf ve kardeşi hakkında bilgi edinmeye çalışınız. Allah'ın rahmetinden asla ümidinizi kesmeyiniz. Çünkü kâfirler güruhu dışında hiç kimse Allah'ın rahmetinden ümidini kesmez.”",
+   "id": "K18b",
+   "ar": "… وَلَا تَایْــَٔسُوا مِنْ رَوْحِ اللّٰهِؕ اِنَّهُ لَا یَایْــَٔسُ مِنْ رَوْحِ اللّٰهِ اِلَّا الْقَوْمُ الْكَافِرُونَ",
+   "tr": "…Allah'ın rahmetinden asla ümidinizi kesmeyiniz. Çünkü kâfirler güruhu dışında hiç kimse Allah'ın rahmetinden ümidini kesmez.",
    "kaynak": "Yûsuf 12/87 (Suat Yıldırım meali)",
    "meal": "Suat Yıldırım"
   },
   {
-   "id": "K19",
-   "ar": "وَاِذْ تَاَذَّنَ رَبُّكُمْ لَئِنْ شَكَرْتُمْ لَاَزٖیدَنَّكُمْ وَلَئِنْ كَفَرْتُمْ اِنَّ عَذَابٖی لَشَدٖیدٌ",
-   "tr": "Ve düşünün ki: Rabbiniz şöyle ilan buyurdu: “Eğer şükrederseniz, Ben nimetlerimi daha da artırırım, ama nankörlük ederseniz haberiniz olsun ki azabım pek şiddetlidir!”",
+   "id": "K19b",
+   "ar": "… لَئِنْ شَكَرْتُمْ لَاَزٖیدَنَّكُمْ وَلَئِنْ كَفَرْتُمْ اِنَّ عَذَابٖی لَشَدٖیدٌ",
+   "tr": "…Eğer şükrederseniz, Ben nimetlerimi daha da artırırım, ama nankörlük ederseniz haberiniz olsun ki azabım pek şiddetlidir!",
    "kaynak": "İbrâhîm 14/7 (Suat Yıldırım meali)",
    "meal": "Suat Yıldırım"
   },
@@ -224,6 +224,223 @@
    "tr": "Yemin ederim zamana: İnsanlar hüsranda. Ancak şunlar müstesna: İman edip makbul ve güzel işler yapanlar, bir de birbirlerine hakkı ve sabrı tavsiye edenler.",
    "kaynak": "Asr 103/1-3 (Suat Yıldırım meali)",
    "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K32",
+   "ar": "اِیَّاكَ نَعْبُدُ وَاِیَّاكَ نَسْتَعٖینُؕ",
+   "tr": "(Haydi öyleyse deyiniz): “Yalnız Sana ibadet eder, yalnız senden medet umarız.”",
+   "kaynak": "Fâtiha 1/5 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K33",
+   "ar": "وَاسْتَعٖینُوا بِالصَّبْرِ وَالصَّلٰوةِؕ وَاِنَّهَا لَكَبٖیرَةٌ اِلَّا عَلَى الْخَاشِعٖینَۙ",
+   "tr": "Sabır göstererek, namazı vesile ederek Allah'tan yardım dileyin! Gerçi bu çok zor bir iştir, fakat içi saygı ile ürperenlere değil…",
+   "kaynak": "Bakara 2/45 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K34",
+   "ar": "اَلَّذٖینَ اِذَٓا اَصَابَتْهُمْ مُصٖیبَةٌۙ قَالُٓوا اِنَّا لِلّٰهِ وَاِنَّٓا اِلَیْهِ رَاجِعُونَؕ",
+   "tr": "Sabırlılar o kimselerdir ki başlarına musîbet geldiğinde, “Biz Allah'a âidiz ve vakti geldiğinde elbette O'na döneceğiz” derler.",
+   "kaynak": "Bakara 2/156 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K35",
+   "ar": "وَمِنْهُمْ مَنْ یَقُولُ رَبَّنَٓا اٰتِنَا فِی الدُّنْیَا حَسَنَةً وَفِی الْاٰخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+   "tr": "Bazıları da, “Ey bizim (Yüce) Rabbimiz! Bize bu dünyada da iyilik ve güzellik ver, âhirette de iyilik ve güzellik ver, Ve bizi cehennem ateşinden koru!” derler.",
+   "kaynak": "Bakara 2/201 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K36",
+   "ar": "… وَعَسٰٓى اَنْ تَكْرَهُوا شَیْـًٔا وَهُوَ خَیْرٌ لَكُمْۚ وَعَسٰٓى اَنْ تُحِبُّوا شَیْـًٔا وَهُوَ شَرٌّ لَكُمْؕ وَاللّٰهُ یَعْلَمُ وَاَنْتُمْ لَا تَعْلَمُونَࣖ",
+   "tr": "…Olur ki hoşlanmadığınız bir şey sizin için hayırlı olur. Olur ki sevip arzu ettiğiniz bir şey sizin için şerli olur. Gerçeği Allah bilir, siz bilmezsiniz.",
+   "kaynak": "Bakara 2/216 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K37",
+   "ar": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ اِذْ هَدَیْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةًۚ اِنَّكَ اَنْتَ الْوَهَّابُ",
+   "tr": "“Ey bizim kerîm Rabbimiz, bizi doğru yola ilettikten sonra kalplerimizi saptırma ve katından bize bir rahmet bağışla. Şüphesiz bağışı bol olan vehhab Sensin Sen!”",
+   "kaynak": "Âl-i İmrân 3/8 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K38",
+   "ar": "قُلْ اِنْ كُنْتُمْ تُحِبُّونَ اللّٰهَ فَاتَّبِعُونٖی یُحْبِبْكُمُ اللّٰهُ وَیَغْفِرْ لَكُمْ ذُنُوبَكُمْؕ وَاللّٰهُ غَفُورٌ رَحٖیمٌ",
+   "tr": "Ey Resulüm, de ki: “Ey insanlar, eğer Allah'ı seviyorsanız, gelin bana uyun ki Allah da sizi sevsin ve günahlarınızı bağışlasın. Allah gafurdur, rahimdir! (çok affedicidir, engin merhamet ve ihsan sahibidir).",
+   "kaynak": "Âl-i İmrân 3/31 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K39",
+   "ar": "اَلَّذٖینَ یُنْفِقُونَ فِی السَّرَّٓاءِ وَالضَّرَّٓاءِ وَالْكَاظِمٖینَ الْغَیْظَ وَالْعَافٖینَ عَنِ النَّاسِؕ وَاللّٰهُ یُحِبُّ الْمُحْسِنٖینَۚ",
+   "tr": "O müttakîler ki bollukta da darlıkta da Allah yolunda harcarlar, kızdıklarında öfkelerini yutar, insanların kusurlarını affederler. Allah da böyle iyi davrananları sever.",
+   "kaynak": "Âl-i İmrân 3/134 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K40",
+   "ar": "كُلُّ نَفْسٍ ذَٓائِقَةُ الْمَوْتِؕ وَاِنَّمَا تُوَفَّوْنَ اُجُورَكُمْ یَوْمَ الْقِیٰمَةِؕ فَمَنْ زُحْزِحَ عَنِ النَّارِ وَاُدْخِلَ الْجَنَّةَ فَقَدْ فَازَؕ وَمَا الْحَیٰوةُ الدُّنْیَٓا اِلَّا مَتَاعُ الْغُرُورِ",
+   "tr": "Her canlı ölümü tadacaktır. Siz ey insanlar, çalışmalarınızın ücretini ancak kıyamet günü tam bir şekilde alacaksınız. O vakit, kim ateşten uzaklaştırılıp cennete yerleştirilirse, işte o muradına ermiştir. Yoksa bu dünya hayatı, aldatıcı ve geçici bir zevkten başka bir şey değildir.",
+   "kaynak": "Âl-i İmrân 3/185 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K41",
+   "ar": "یَٓا اَیُّهَا الَّذٖینَ اٰمَنُوا كُونُوا قَوَّامٖینَ لِلّٰهِ شُهَدَٓاءَ بِالْقِسْطِؗ وَلَا یَجْرِمَنَّكُمْ شَنَاٰنُ قَوْمٍ عَلٰٓى اَلَّا تَعْدِلُواؕ اِعْدِلُواࣞ هُوَ اَقْرَبُ لِلتَّقْوٰىؗ وَاتَّقُوا اللّٰهَؕ اِنَّ اللّٰهَ خَبٖیرٌ بِمَا تَعْمَلُونَ",
+   "tr": "Ey iman edenler! Haktan yana olup vargücünüzle ve bütün işlerinizde adaleti gerçekleştirin ve adalet numunesi şahitler olun. Bir topluluğa karşı, içinizde beslediğiniz kin ve öfke, sizi adaletsizliğe sürüklemesin. Âdil davranın, takvâya en uygun hareket budur. Allah'a karşı gelmekten sakının. Çünkü Allah yaptığınız her şeyden haberdardır.",
+   "kaynak": "Mâide 5/8 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K42",
+   "ar": "قَالَا رَبَّنَا ظَلَمْنَٓا اَنْفُسَنَا وَاِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرٖینَ",
+   "tr": "“Ey bizim Rabbimiz, kendimize yazık ettik. Şayet Sen kusurumuzu örtüp, bize merhamet buyurmazsan, en büyük kayba uğrayanlardan oluruz!” diye yalvarıp yakardılar.",
+   "kaynak": "A'râf 7/23 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K43",
+   "ar": "وَاَطٖیعُوا اللّٰهَ وَرَسُولَهُ وَلَا تَنَازَعُوا فَتَفْشَلُوا وَتَذْهَبَ رٖیحُكُمْ وَاصْبِرُواؕ اِنَّ اللّٰهَ مَعَ الصَّابِرٖینَۚ",
+   "tr": "Allah'a ve Resulüne itaat edin, sakın birbirinizle ihtilaf etmeyin; sonra korkuya kapılıp za'fa düşersiniz, rüzgârınız (kuvvetiniz) gider. Bir de tam mânasıyla sabredin. Çünkü Allah sabredenlerle beraberdir.",
+   "kaynak": "Enfâl 8/46 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K44",
+   "ar": "اَلَٓا اِنَّ اَوْلِیَٓاءَ اللّٰهِ لَا خَوْفٌ عَلَیْهِمْ وَلَا هُمْ یَحْزَنُونَۚ",
+   "tr": "İyi bilesiniz ki Allah'ın velîlerine korku yoktur, onlar üzüntüye de uğramazlar.",
+   "kaynak": "Yûnus 10/62 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K45",
+   "ar": "وَاعْبُدْ رَبَّكَ حَتّٰى یَاْتِیَكَ الْیَقٖینُ",
+   "tr": "Sana ölüm gelip çatıncaya kadar da Rabbine ibadet et.",
+   "kaynak": "Hicr 15/99 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K46",
+   "ar": "اُدْعُ اِلٰى سَبٖیلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ وَجَادِلْهُمْ بِالَّتٖی هِیَ اَحْسَنُؕ اِنَّ رَبَّكَ هُوَ اَعْلَمُ بِمَنْ ضَلَّ عَنْ سَبٖیلِهٖ وَهُوَ اَعْلَمُ بِالْمُهْتَدٖینَ",
+   "tr": "Sen insanları Allah yoluna hikmetle, güzel ve makul öğütlerle dâvet et, gerektiği zaman da onlarla en güzel tarzda mücadele et. Rabbin, elbette, yolundan sapanları en iyi bildiği gibi kimlerin doğru yola geleceğini de pek iyi bilir.",
+   "kaynak": "Nahl 16/125 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K47",
+   "ar": "اِنَّ اللّٰهَ مَعَ الَّذٖینَ اتَّقَوْا وَالَّذٖینَ هُمْ مُحْسِنُونَ",
+   "tr": "Çünkü Allah fenalıktan korunanlar ve hep güzel davrananlarla beraberdir.",
+   "kaynak": "Nahl 16/128 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K48",
+   "ar": "اِذْ اَوَى الْفِتْیَةُ اِلَى الْكَهْفِ فَقَالُوا رَبَّنَٓا اٰتِنَا مِنْ لَدُنْكَ رَحْمَةً وَهَیِّئْ لَنَا مِنْ اَمْرِنَا رَشَدًا",
+   "tr": "Vakta ki o genç yiğitler mağaraya çekildiler. Şöyle niyaz ettiler: “Ulu Rabbimiz! Katından bir rahmet ver ve şu dâvamızda doğruluk ve muvaffakiyet ihsan eyle bize!”",
+   "kaynak": "Kehf 18/10 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K49",
+   "ar": "قَالَ لَا تَخَافَٓا اِنَّنٖی مَعَكُمَٓا اَسْمَعُ وَاَرٰى",
+   "tr": "“Korkmayın!” buyurdu, “Ben sizinle beraberim, her şeyi işitir ve görürüm.”",
+   "kaynak": "Tâhâ 20/46 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K50",
+   "ar": "وَذَا النُّونِ اِذْ ذَهَبَ مُغَاضِبًا فَظَنَّ اَنْ لَنْ نَقْدِرَ عَلَیْهِ فَنَادٰى فِی الظُّلُمَاتِ اَنْ لَٓا اِلٰهَ اِلَّٓا اَنْتَ سُبْحَانَكَࣗ اِنّٖی كُنْتُ مِنَ الظَّالِمٖینَۚ",
+   "tr": "Zünnûn'u da an. Hani o halkına kızmış, onlardan ayrılmış, Bizim kendisini sıkıştırmayacağımızı sanmıştı. Sonra karanlıklar içinde şöyle yakarmıştı: “Ya Rabbî! Sensin İlah, Senden başka yoktur ilah. Sübhansın, bütün noksanlardan münezzehsin, Yücesin! Doğrusu kendime zulmettim, yazık ettim. Affını bekliyorum Rabbim!”",
+   "kaynak": "Enbiyâ 21/87 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K51",
+   "ar": "قَدْ اَفْلَحَ الْمُؤْمِنُونَۙ اَلَّذٖینَ هُمْ فٖی صَلَاتِهِمْ خَاشِعُونَۙ وَالَّذٖینَ هُمْ عَنِ اللَّغْوِ مُعْرِضُونَۙ",
+   "tr": "Muhakkak ki müminler, mutluluk ve başarıya erdiler. Onlar namazlarında tam bir saygı ve tevazu içindedirler. Onlar boş şeylerden uzak dururlar.",
+   "kaynak": "Mü'minûn 23/1-3 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K52",
+   "ar": "وَلَا یَاْتَلِ اُولُوا الْفَضْلِ مِنْكُمْ وَالسَّعَةِ اَنْ یُؤْتُٓوا اُولِی الْقُرْبٰى وَالْمَسَاكٖینَ وَالْمُهَاجِرٖینَ فٖی سَبٖیلِ اللّٰهِࣕ وَلْیَعْفُوا وَلْیَصْفَحُواؕ اَلَا تُحِبُّونَ اَنْ یَغْفِرَ اللّٰهُ لَكُمْؕ وَاللّٰهُ غَفُورٌ رَحٖیمٌ",
+   "tr": "İçinizden fazilet ve imkân sahibi olanlar, akrabalara, fakirlere, Allah yolunda hicret etmiş olanlara sadaka vermeme hususunda yemin etmesinler! Affedip müsamaha göstersinler. Siz de Allah'ın sizi affedip müsamaha göstermesini arzu etmez misiniz? Allah gerçekten gafurdur, rahîmdir (çok affedicidir, merhamet ve ihsanı boldur).",
+   "kaynak": "Nûr 24/22 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K53",
+   "ar": "اُتْلُ مَٓا اُوحِیَ اِلَیْكَ مِنَ الْكِتَابِ وَاَقِمِ الصَّلٰوةَؕ اِنَّ الصَّلٰوةَ تَنْهٰى عَنِ الْفَحْشَٓاءِ وَالْمُنْكَرِؕ وَلَذِكْرُ اللّٰهِ اَكْبَرُؕ وَاللّٰهُ یَعْلَمُ مَا تَصْنَعُونَ",
+   "tr": "Sana vahyedilen kitabı okuyup tebliğ et, namazı hakkıyla ifa et. Muhakkak ki namaz, insanı, ahlâk dışı davranışlardan, meşrû olmayan işlerden uzak tutar. Allah'ı namazla anmak, elbette en büyük fazilettir. Allah bütün işlediklerinizi bilir.",
+   "kaynak": "Ankebût 29/45 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K54",
+   "ar": "وَمِنْ اٰیَاتِهٖٓ اَنْ خَلَقَ لَكُمْ مِنْ اَنْفُسِكُمْ اَزْوَاجًا لِتَسْكُنُٓوا اِلَیْهَا وَجَعَلَ بَیْنَكُمْ مَوَدَّةً وَرَحْمَةًؕ اِنَّ فٖی ذٰلِكَ لَاٰیَاتٍ لِقَوْمٍ یَتَفَكَّرُونَ",
+   "tr": "O'nun (varlığının ve kudretinin) delillerinden biri de: Kendilerine ısınmanız için, size içinizden eşler yaratması, birbirinize karşı sevgi ve şefkat var etmesidir. Elbette bunda, düşünen kimseler için ibretler vardır.",
+   "kaynak": "Rûm 30/21 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K55",
+   "ar": "یَا بُنَیَّ اَقِمِ الصَّلٰوةَ وَاْمُرْ بِالْمَعْرُوفِ وَانْهَ عَنِ الْمُنْكَرِ وَاصْبِرْ عَلٰى مَٓا اَصَابَكَؕ اِنَّ ذٰلِكَ مِنْ عَزْمِ الْاُمُورِۚ",
+   "tr": "Evladım, namazı hakkıyla ifa et, iyiliği yay, kötülüğü de önlemeye çalış, ve başına gelen sıkıntılara sabret. Çünkü bunlar azim ve kararlılık gerektiren işlerdendir.",
+   "kaynak": "Lokmân 31/17 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K56",
+   "ar": "قُلْ یَا عِبَادِ الَّذٖینَ اٰمَنُوا اتَّقُوا رَبَّكُمْؕ لِلَّذٖینَ اَحْسَنُوا فٖی هٰذِهِ الدُّنْیَا حَسَنَةٌؕ وَاَرْضُ اللّٰهِ وَاسِعَةٌؕ اِنَّمَا یُوَفَّى الصَّابِرُونَ اَجْرَهُمْ بِغَیْرِ حِسَابٍ",
+   "tr": "Benden naklen onlara de ki: “Ey iman eden kullarım! Rabbinize karşı gelmekten sakının. Bu dünyada iyi işler yapanlar, mutlaka iyilik bulurlar. Allah'ın dünyası geniştir. Hak yolunda sabredenlere ücretleri sınırsız bir tarzda ödenir.”",
+   "kaynak": "Zümer 39/10 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K57",
+   "ar": "وَقَالَ رَبُّكُمُ ادْعُونٖٓی اَسْتَجِبْ لَكُمْؕ اِنَّ الَّذٖینَ یَسْتَكْبِرُونَ عَنْ عِبَادَتٖی سَیَدْخُلُونَ جَهَنَّمَ دَاخِرٖینَࣖ",
+   "tr": "Rabbiniz buyurdu ki: “Bana dua edin ki size karşılık vereyim. Zira Bana ibadet, yani dua etmeyi kibirlerine yediremeyenler, zelil ve rezil olarak cehenneme gireceklerdir.”",
+   "kaynak": "Mü'min 40/60 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K58",
+   "ar": "یَٓا اَیُّهَا الَّذٖینَ اٰمَنُوا اجْتَنِبُوا كَثٖیرًا مِنَ الظَّنِّؗ اِنَّ بَعْضَ الظَّنِّ اِثْمٌ وَلَا تَجَسَّسُوا وَلَا یَغْتَبْ بَعْضُكُمْ بَعْضًاؕ اَیُحِبُّ اَحَدُكُمْ اَنْ یَاْكُلَ لَحْمَ اَخٖیهِ مَیْتًا فَكَرِهْتُمُوهُؕ وَاتَّقُوا اللّٰهَؕ اِنَّ اللّٰهَ تَوَّابٌ رَحٖیمٌ",
+   "tr": "Ey iman edenler! Zandan çok sakının. Çünkü zanların bir kısmı günahtır. Birbirinizin gizli hallerini araştırmayın. Kiminiz kiminizi gıybet etmesin. Hiç sizden biriniz ölmüş kardeşinin cesedini dişlemekten hoşlanır mı? İşte bundan hemen tiksindiniz! Öyleyse Allah'ın azabından korkun da bu çirkin işten kendinizi koruyun. Allah tevvabdır, rahîmdir (tövbeleri kabul eder, merhamet ve ihsanı boldur).",
+   "kaynak": "Hucurât 49/12 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K59",
+   "ar": "یَٓا اَیُّهَا النَّاسُ اِنَّا خَلَقْنَاكُمْ مِنْ ذَكَرٍ وَاُنْثٰى وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَٓائِلَ لِتَعَارَفُواؕ اِنَّ اَكْرَمَكُمْ عِنْدَ اللّٰهِ اَتْقٰیكُمْؕ اِنَّ اللّٰهَ عَلٖیمٌ خَبٖیرٌ",
+   "tr": "Ey insanlar! Biz sizi bir erkekle bir kadından yarattık. Birbirinizi tanıyıp sahip çıkmanız için milletlere, sülâlelere ayırdık. Şunu unutmayın ki Allah'ın nazarında en değerli, en üstün olanınız, takvâda (Allah'ı sayıp haramlardan sakınmada) en ileri olandır. Muhakkak ki Allah her şeyi mükemmelen bilir, her şeyden hakkıyla haberdardır.",
+   "kaynak": "Hucurât 49/13 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K60",
+   "ar": "اَلَّذٖی خَلَقَ الْمَوْتَ وَالْحَیٰوةَ لِیَبْلُوَكُمْ اَیُّكُمْ اَحْسَنُ عَمَلًاؕ وَهُوَ الْعَزٖیزُ الْغَفُورُۙ",
+   "tr": "Hanginizin daha güzel iş ortaya koyacağını denemek için, ölümü ve hayatı yaratan O'dur. O azîzdir, gafurdur (üstün kudret sahibidir, affı ve mağfireti boldur).",
+   "kaynak": "Mülk 67/2 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K61",
+   "ar": "فَاِذَا فَرَغْتَ فَانْصَبْۙ وَاِلٰى رَبِّكَ فَارْغَبْ",
+   "tr": "O halde bir işi bitirince, hemen başka işe giriş, onunla uğraş. Hep Rabbine yönel, O'na yaklaş.",
+   "kaynak": "İnşirâh 94/7-8 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
+  },
+  {
+   "id": "K62",
+   "ar": "فَمَنْ یَعْمَلْ مِثْقَالَ ذَرَّةٍ خَیْرًا یَرَهُؕ وَمَنْ یَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا یَرَهُ",
+   "tr": "Zerre ağırlığınca hayır yapan onu bulur. Zerre ağırlığınca şer yapan da onu bulur.",
+   "kaynak": "Zilzâl 99/7-8 (Suat Yıldırım meali)",
+   "meal": "Suat Yıldırım"
   }
  ],
  "hadis_secili": [
@@ -236,11 +453,27 @@
    "kaynak": "Riyâzü's-Sâlihîn Muhtasarı (Işık Yayınları), hadis 1, s.14-15 (Buhârî, Müslim)"
   },
   {
-   "id": "HI02",
+   "id": "HI02a",
    "no": 17,
    "ravi": "Hâris İbn Âsım el-Eş’arî",
-   "ar": "اَلطُّهُورُ شَطْرُ الْإِيمَانِ، وَالْحَمْدُ لِلّٰهِ تَمْلَأُ الْمِيزَانَ، وَسُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ تَمْلَآنِ أَوْ تَمْلَأُ مَا بَيْنَ السَّمٰوَاتِ وَالْأَرْضِ، وَالصَّلَاةُ نُورٌ، وَالصَّدَقَةُ بُرْهَانٌ، وَالصَّبْرُ ضِيَاءٌ، وَالْقُرْآنُ حُجَّةٌ لَكَ أَوْ عَلَيْكَ. كُلُّ النَّاسِ يَغْدُو فَبَائِعٌ نَفْسَهُ فَمُعْتِقُهَا أَوْ مُوبِقُهَا",
-   "tr": "Temizlik, imanın yarısıdır. ‘Elhamdülillah’ zikri mizanı doldurur. ‘Sübhânallah’ ve ‘Elhamdülillah’ zikirleri ise yer ile gökler arasını (sevapla) doldurur. Namaz bir nurdur. Sadaka bir burhandır (delildir). Sabır ise (kişinin yolunu aydınlatan) bir ziyadır. Kur’ân, (ona uyup uymama ölçüsünde) senin ya lehinde ya da aleyhinde bir delildir. Her yeni gün başlarken kişi pazara çıkıp kendini bir köle gibi satışa arz etmiş demektir; neticede ya Allah’a itaatiyle kendini azaptan kurtarmış ya da şeytana uymak suretiyle kendini helâk etmiş olur.",
+   "ar": "اَلطُّهُورُ شَطْرُ الْإِيمَانِ",
+   "tr": "Temizlik, imanın yarısıdır.",
+   "kaynak": "Riyâzü's-Sâlihîn Muhtasarı (Işık Yayınları), hadis 17, s.22 (Müslim)"
+  },
+  {
+   "id": "HI02b",
+   "no": 17,
+   "ravi": "Hâris İbn Âsım el-Eş’arî",
+   "ar": "وَالْحَمْدُ لِلّٰهِ تَمْلَأُ الْمِيزَانَ، وَسُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ تَمْلَآنِ أَوْ تَمْلَأُ مَا بَيْنَ السَّمٰوَاتِ وَالْأَرْضِ",
+   "tr": "‘Elhamdülillah’ zikri mizanı doldurur. ‘Sübhânallah’ ve ‘Elhamdülillah’ zikirleri ise yer ile gökler arasını (sevapla) doldurur.",
+   "kaynak": "Riyâzü's-Sâlihîn Muhtasarı (Işık Yayınları), hadis 17, s.22 (Müslim)"
+  },
+  {
+   "id": "HI02c",
+   "no": 17,
+   "ravi": "Hâris İbn Âsım el-Eş’arî",
+   "ar": "وَالصَّلَاةُ نُورٌ، وَالصَّدَقَةُ بُرْهَانٌ، وَالصَّبْرُ ضِيَاءٌ، وَالْقُرْآنُ حُجَّةٌ لَكَ أَوْ عَلَيْكَ. كُلُّ النَّاسِ يَغْدُو فَبَائِعٌ نَفْسَهُ فَمُعْتِقُهَا أَوْ مُوبِقُهَا",
+   "tr": "Namaz bir nurdur. Sadaka bir burhandır (delildir). Sabır ise (kişinin yolunu aydınlatan) bir ziyadır. Kur’ân, (ona uyup uymama ölçüsünde) senin ya lehinde ya da aleyhinde bir delildir. Her yeni gün başlarken kişi pazara çıkıp kendini bir köle gibi satışa arz etmiş demektir; neticede ya Allah’a itaatiyle kendini azaptan kurtarmış ya da şeytana uymak suretiyle kendini helâk etmiş olur.",
    "kaynak": "Riyâzü's-Sâlihîn Muhtasarı (Işık Yayınları), hadis 17, s.22 (Müslim)"
   },
   {
@@ -292,11 +525,11 @@
    "kaynak": "Riyâzü's-Sâlihîn Muhtasarı (Işık Yayınları), hadis 172, s.122 (Müslim)"
   },
   {
-   "id": "HI09",
+   "id": "HI09b",
    "no": 196,
    "ravi": "Ebû Musa el-Eş’arî",
-   "ar": "«اَلْمَرْءُ مَعَ مَنْ أَحَبَّ» وَفِي رِوَايَةٍ: قِيلَ لِلنَّبِيِّ ﷺ: اَلرَّجُلُ يُحِبُّ الْقَوْمَ وَلَمْ يَلْحَقْ بِهِمْ؟ قَالَ: «اَلْمَرْءُ مَعَ مَنْ أَحَبَّ»",
-   "tr": "“Kişi sevdiği ile beraberdir.” Diğer rivayette ise, Resûl-i Ekrem’e, “İnsan bir topluluğu sevdiği halde onlar gibi yaşamaya muvaffak olamazsa nasıl olacak?” diye sorulduğunda şöyle buyurduğu kaydedilmiştir: “Kişi sevdiği ile beraberdir.”",
+   "ar": "قِيلَ لِلنَّبِيِّ ﷺ: اَلرَّجُلُ يُحِبُّ الْقَوْمَ وَلَمْ يَلْحَقْ بِهِمْ؟ قَالَ: «اَلْمَرْءُ مَعَ مَنْ أَحَبَّ»",
+   "tr": "Resûl-i Ekrem’e, “İnsan bir topluluğu sevdiği halde onlar gibi yaşamaya muvaffak olamazsa nasıl olacak?” diye sorulduğunda şöyle buyurduğu kaydedilmiştir: “Kişi sevdiği ile beraberdir.”",
    "kaynak": "Riyâzü's-Sâlihîn Muhtasarı (Işık Yayınları), hadis 196, s.136 (Buhârî, Müslim)"
   },
   {
